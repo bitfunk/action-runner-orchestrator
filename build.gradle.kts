@@ -39,6 +39,6 @@ fun isNonStable(version: String): Boolean {
 }
 
 tasks.named<Wrapper>("wrapper") {
-    gradleVersion = "8.8"
+    gradleVersion = "9.9.4"
     distributionType = Wrapper.DistributionType.ALL
 }
